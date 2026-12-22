@@ -1,0 +1,17 @@
+# Non caricare mai chiavi private in un repository pubblico!
+private-key.pem
+private_key.pem
+*private*.pem
+*privkey*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# File di ambiente e sistema
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
